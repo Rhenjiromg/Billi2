@@ -1,0 +1,8 @@
+{
+  "build": {
+    "development": {
+      "android": { "buildType": "apk" },
+      "env": { "API_URL": "https://server--billi2-fd161.us-central1.hosted.app" }
+    }
+  }
+}
