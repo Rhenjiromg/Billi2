@@ -12,8 +12,6 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { getPerPerson } from "../../../backend/receipt/receipt";
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import type {
-  PersonBreakdown,
-  PersonItemLine,
   FinalScreenProps,
   PerPersonResponse,
 } from "../../../shared/BreakdownTypes";
@@ -32,7 +30,7 @@ function FinalScreen({ receiptId, onDone }: FinalScreenProps) {
   const styles = finalStyles;
 
   const [expandedPeople, setExpandedPeople] = useState({});
-  const MAX_VISIBLE_ITEMS = 6;
+  const MAX_VISIBLE_ITEMS = 2;
 
   const toggleExpanded = (person: any) =>
     setExpandedPeople((prev) => ({ ...prev, [person]: !prev[person] }));

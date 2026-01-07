@@ -1,5 +1,3 @@
-import axios from "axios";
-import * as SecureStore from "expo-secure-store";
 import {
   GetAllReceiptsResponse,
   Misc,

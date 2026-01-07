@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { AssignItemsProps, ReceiptItem } from "../../../shared/ReceiptTypes";
-import { commitAssign } from "../../../backend/receipt/receipt";
+import { commitAssign } from "@backendreceipt/receipt";
 import {
   Alert,
   FlatList,
@@ -11,7 +11,7 @@ import {
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
-function AssignItems({
+export default function AssignItems({
   names,
   items,
   onCancel,

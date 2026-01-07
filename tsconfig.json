@@ -2,7 +2,17 @@
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
     "jsx": "react-native",
-    "strict": true
+    "strict": true, 
+    "baseUrl": ".", 
+    "paths": {
+      "@backendauth/*": ["./src/backend/auth/*"], 
+      "@backendreceipt/*": ["./src/backend/receipt/*"], 
+      "@backend/*": ["./src/backend/*"],
+      "@frontend/*": ["./src/frontend/*"], 
+      "@maintabs/*": ["./src/frontend/maintabs/*"], 
+      "@receiptcomponents/*": ["./src/frontend/receipt components/*"], 
+      "@shared/*": ["./src/shared/*"]
+    }
   },
-  "include": ["**/*.ts", "**/*.tsx"]
+  "include": ["**/*.ts", "**/*.tsx"], 
 }

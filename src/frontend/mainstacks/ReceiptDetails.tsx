@@ -11,7 +11,7 @@ import {
 } from "react-native";
 import { useNavigation, useRoute } from "@react-navigation/native";
 import type { RouteProp } from "@react-navigation/native";
-import { getReceiptById } from "../../backend/receipt/receipt";
+import { getReceiptById } from "@backendreceipt/receipt";
 import { MainStackParamList } from "./MainStacks";
 
 type ReceiptRouteProp = RouteProp<MainStackParamList, "ReceiptDetails">;
